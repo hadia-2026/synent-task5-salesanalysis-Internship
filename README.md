@@ -143,6 +143,11 @@ pip install pandas numpy matplotlib seaborn notebook
 ## Conclusion
 
 The analysis demonstrates that strong sales growth does not necessarily guarantee strong profitability. Effective discount management, product-level profitability monitoring, regional performance improvement, and inventory planning can support more sustainable business growth.
+## Project Presentation
+
+The presentation summarizes the project objectives, analytical methodology, key findings, business insights, and strategic recommendations.
+
+[View Project Presentation](docs/Task5_Superstore_Sales_Analysis.pptx)
 
 ---
 
